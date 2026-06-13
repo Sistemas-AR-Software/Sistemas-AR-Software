@@ -1,16 +1,52 @@
-## Hi there 👋
+# 👋 Welcome to Sistemas AR Software
 
-<!--
-**Sistemas-AR-Software/Sistemas-AR-Software** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Full Stack Development
 
-Here are some ideas to get you started:
+Building modern, scalable and innovative software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Technologies
+
+- Laravel
+- PHP
+- JavaScript
+- MySQL
+- Livewire
+- Tailwind CSS
+- HTML5
+- CSS3
+- Git & GitHub
+
+---
+
+## 📌 Featured Projects
+
+### 🛒 Marketplace Platform
+Modern marketplace built with Laravel and Tailwind CSS.
+
+### 📍 Attendance Control System with GPS Validation
+Web application for attendance management and location verification.
+
+### 📦 VIDRIEX Inventory System
+Sales and inventory management system developed with PHP and MySQL.
+
+### 🌐 Custom Web Applications
+Elegant, responsive and scalable solutions.
+
+---
+
+## 🌎 Location
+
+Bogotá, Colombia
+
+---
+
+## 📫 Contact
+
+GitHub: https://github.com/Sistemas-AR-Software
+
+---
+
+### ⭐ Sistemas AR Software
+Creating elegant, scalable and innovative applications.
